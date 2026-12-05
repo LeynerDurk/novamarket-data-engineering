@@ -1,0 +1,5 @@
+tabla,problema,severidad,accion
+orders,Estados diferentes de pedidos,Media,Conservar y clasificar por estado
+reviews,Valores nulos en review_comment_title,Baja,Conservar nulos; no eliminar reseñas
+geolocation,Duplicados exactos,Media,Investigar y deduplicar en capa procesada
+orders,Identificador order_id,Baja,Validar unicidad y conservar como clave
